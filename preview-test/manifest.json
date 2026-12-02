@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "backend": "native",
+  "rasterEngine": "libreoffice",
+  "source": "saved",
+  "inputPath": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\scale_test.docx",
+  "sourceSha256": "b5c0295109411330f528d886d1a49acc15750bf522be416cb9d5ad0482447373",
+  "dpi": 130,
+  "pageCount": 1,
+  "images": [
+    {
+      "index": 1,
+      "page": 1,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-test\\page-0001.png",
+      "width": 1075,
+      "height": 1521,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 13512
+    }
+  ],
+  "missingFonts": [
+    "Courier"
+  ]
+}

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>第四章 计算机体系结构 · 思维导图</title>
+  </head>
+  <body>
+    <outline text="① 计算机系统的组成" _note="例：手机：屏幕电池是硬件，微信是软件" _source="2">
+      <outline text="硬件系统：主机＋外设：负责运算和存储的那部分是主机，其余与外界打交道" _note="例：机箱里的主板、CPU、内存属于主机" _source="2"/>
+      <outline text="软件系统：系统＋应用：指挥硬件干活的指令集合，分成两层" _note="例：Windows是系统软件，浏览器是应用软件" _source="2"/>
+    </outline>
+    <outline text="② 计算机硬件的基本结构" _source="3">
+      <outline text="五大基本组成部件：按功能切成五块：输入、运算、控制、存储、输出" _note="例：键盘输入→CPU运算→屏幕输出" _source="3">
+        <outline text="中央处理器＝运算器＋控制器：运算器和控制器总被合在一起，叫CPU" _note="例：课件虚线框里圈住的正是这两块" _source="3"/>
+      </outline>
+      <outline text="主机与外设：主机装CPU和内存，外设负责对外打交道" _note="例：硬盘、键盘、显示器都算外部设备" _source="4"/>
+      <outline text="三种外形，同一套结构：台式机、笔记本、手机拆开看，零件种类几乎一样" _note="例：手机把实体键盘换成屏幕上的虚拟键盘" _source="5"/>
+    </outline>
+    <outline text="③ 中央处理器（CPU）" _source="6">
+      <outline text="运算器（ALU）：专门做算术和逻辑运算的部件" _note="例：加+、减-、乘*、除/，指标看字长和运算速度" _source="6"/>
+      <outline text="控制器：取指、解释、执行：像指挥员，一步步把指令变成各部件动作" _note="例：先取指令，再解释含义，最后控制执行" _source="6"/>
+      <outline text="寄存器（register）：CPU内部的临时高速存储单元，比内存还快" _note="例：分通用寄存器和专用寄存器两类" _source="6"/>
+    </outline>
+    <outline text="④ 存储器（memory）" _source="7">
+      <outline text="RAM：可读可写、断电即丢：正在运行的程序和数据都住这里，一断电就清空" _note="例：没保存的Word文档，断电就没了" _source="7"/>
+      <outline text="ROM：只能读、断电不丢：出厂就写好的内容，断电也留着" _note="例：存系统引导程序和基本I/O程序" _source="7"/>
+      <outline text="静态SRAM与动态DRAM：DRAM靠电容存电、要不断刷新；SRAM不用刷新" _note="例：DRAM做内存条，SRAM做缓存Cache" _source="8">
+        <outline text="内存单元与地址：每个单元存8位二进制数，靠编号找它" _note="例：单元编号38F04H、38F05H就是地址" _source="8"/>
+      </outline>
+      <outline text="Cache：贴在CPU旁的缓存：越靠近CPU越快越贵：CPU→Cache→内存→外存" _note="例：分L1、L2、L3三级，L1最快最小" _source="9"/>
+    </outline>
+    <outline text="⑤ 主板与总线" _source="10">
+      <outline text="主板上的插槽与接口：CPU、内存、硬盘、键鼠各有各的插口" _note="例：CPU芯片插槽、内存条插槽、SATA硬盘接口" _source="11"/>
+      <outline text="三组总线各管一件事：地址总线报门牌，数据总线送货，控制总线发号令" _note="例：地址总线ABUS、数据总线DBUS" _source="12">
+        <outline text="PC、IR、MAR、MDR：分别记着下一条指令的地址、当前指令、访存地址和数据" _note="例：程序计数器PC里存着下一条指令的地址" _source="12"/>
+      </outline>
+    </outline>
+    <outline text="⑥ 程序的执行过程" _source="13">
+      <outline text="源码到可执行文件四步：预处理、编译、汇编、链接，一步换一种文件" _note="例：hello.c→hello.i→hello.s→hello.o→hello" _source="13"/>
+      <outline text="三级语言层层翻译：高级语言像人话，汇编像缩写，机器码才是硬件认的" _note="例：高级语言程序经编译成汇编，再汇编成机器码" _source="15"/>
+      <outline text="CPU模型机与数据通路：把CPU画成几条大路：数据、地址、控制各走各的" _note="例：黄色框是CPU，右边是存储器" _source="16"/>
+      <outline text="汇编语言与汇编器：用助记符代替0和1，再由汇编器翻回机器码" _note="例：助记符mnemonic就是lw、add、store这类写法" _source="17"/>
+    </outline>
+    <outline text="⑦ 指令系统（ISA）" _source="18">
+      <outline text="ISA：软硬件的分界线：软件只按指令集写，不必管电路怎么实现" _note="例：同一份程序换个同ISA的CPU照样能跑" _source="18"/>
+      <outline text="为什么要有ISA：早期软件直接对着硬件写，换个型号就跑不起来" _note="例：同一公司不同计算机产品，软件也不能通用" _source="19"/>
+      <outline text="指令＝操作码＋操作数：前半段说干什么，后半段说要动哪些数据" _note="例：ADD R6,R2,R6：把R6和R2相加后写回R6" _source="23">
+        <outline text="16位指令的字段划分：前4位是操作码，足够区分16条不同的指令" _note="例：0001 110 010 110 就是ADD R6,R2,R6" _source="23"/>
+      </outline>
+      <outline text="完整ISA需要的四类指令：会算、会比、会跳转，还得能停得下来" _note="例：算数+-*÷、逻辑and/or/not、条件转移、停机" _source="24"/>
+    </outline>
+    <outline text="⑧ 处理器架构" _source="25">
+      <outline text="架构由数据类型决定：要处理的信息越复杂，处理器就得越复杂" _note="例：处理的数据不同，需要的指令就不同" _source="25"/>
+      <outline text="单核CPU的单操作数架构：一次只取一个操作数，靠寄存器配合ALU算" _note="例：32位指令：op 6位、rs与rt各5位、imm 16位" _source="26"/>
+      <outline text="主流指令集（IP）：不同厂家各有一套指令集，互相不通用" _note="例：x86、ARM、MIPS、Power、C6000、RISC-V" _source="27"/>
+      <outline text="RISC-V开放生态：指令集开放，谁都能拿来设计自己的芯片" _note="例：RISC-V基金会成员众多；华为有灵犀LinxiISA" _source="28"/>
+    </outline>
+    <outline text="⑨ 机器指令在CPU内部的运作" _source="29">
+      <outline text="先问两个核心问题：课件先追问：数据怎么在部件之间流动，又怎么让它更快" _source="30"/>
+      <outline text="冯·诺依曼体系结构：电脑就是输入设备、输出设备、存储器加一个CPU四块拼起来" _note="例：键盘进、显示器出，中间由CPU算、存储器存" _source="31">
+        <outline text="CPU=控制器+运算器：控制器负责指挥调度，运算器负责算数，合起来才是CPU" _note="例：图中CPU内部分成控制单元与算术逻辑单元（ALU）" _source="31"/>
+      </outline>
+      <outline text="指令周期：CPU的心跳：CPU反复做同一套动作：取指令、译码、执行，周而复始" _note="例：LDA x 把地址5里的数装进累加器，最后 AC=527" _source="32">
+        <outline text="取指四步：MAR→MBR→IR：按PC给的地址把指令搬进指令寄存器，然后PC自动加1" _note="例：MAR←PC；MBR←M[MAR]；IR←MBR；PC←PC+1" _source="32"/>
+        <outline text="四个关键寄存器：PC记下一条指令在哪，MAR记地址，MBR当搬运工，IR存当前指令" _note="例：例：PC=2，取出的指令是 00000000 00000101" _source="32"/>
+      </outline>
+      <outline text="机器指令小结：顺序执行：内存是编号的连续空间，程序一条接一条跑，遇到分支才跳走" _note="例：数据和指令平时躺在内存，要算之前先进CPU寄存器" _source="33"/>
+    </outline>
+    <outline text="⑩ 指令的并行执行机制" _note="例：这一节讲流水线与精简指令集（RISC）" _source="34">
+      <outline text="算力单位：FLOPS与TOPS：衡量芯片每秒能算多少次，就像汽车每小时能跑多少公里" _note="例：TOPS是每秒1万亿次运算，FLOPS专指数浮点运算" _source="35">
+        <outline text="FLOPS按百万十亿万亿分级：M是百万、G是十亿、T是万亿，每往上一级就乘1000" _note="例：1 TFLOPS = 每秒10¹²次浮点运算" _source="35"/>
+        <outline text="TOPS/W：每瓦能算多少：不只比谁算得快，还要比谁更省电，等于算力除以功耗" _note="例：1W功耗下能做多少次运算，手机芯片最爱比这个" _source="35"/>
+      </outline>
+      <outline text="福特的流水线（灵感来源）：一辆车拆成多个工位同时装，成品一台接一台下线" _note="例：课件贴福特广告：Touring $290、Coupe $520" _source="36"/>
+      <outline text="用流水线思想运行指令：四道工序同时开工，每个时钟都有一条指令流到下一段" _note="例：T1取指、T2译码、T3执行，指令1到4交错推进" _source="37">
+        <outline text="五级流水线与级间寄存器：两段工序之间加个寄存器存中间结果，各段就能同时干活" _note="例：取指→译码→执行→访存→写回，PC在取指段更新" _source="38"/>
+      </outline>
+      <outline text="流水线的本质：只加控制：没多买计算和存储设备，只靠调度让现有资源一刻不闲" _note="例：同一套ALU和数据存储器被五个阶段轮流使用" _source="39"/>
+      <outline text="RISC与CISC：两条路线：一种把指令做得少而简单，一种做得全而复杂" _note="例：手机ARM走RISC，电脑x86走CISC" _source="40">
+        <outline text="80x86最常用的10条指令：真正天天用的就那十来条，其余指令几乎没人碰" _note="例：load 22%、条件分支20%、比较16%，合计95%" _source="41"/>
+      </outline>
+      <outline text="指令使用频度相差悬殊：20%的指令扛了80%的运行时间，剩下80%很少露面" _note="例：CISC为极少用到的指令也支付了整套硬件代价" _source="42">
+        <outline text="CISC的四项代价：指令越复杂，硬件越臃肿，电费和麻烦也跟着涨" _note="例：效率低、控制器占地大、能耗增加、不利于流水" _source="43"/>
+      </outline>
+      <outline text="CISC与RISC对比：CISC一条指令干很多事，RISC每条只干一点点" _note="例：PowerPC是RISC，Intel x86是CISC" _source="44"/>
+      <outline text="RISC的优势：指令简单又固定，硬件就能做小，省电还好排流水线" _note="例：只有LOAD、STORE能访存，其余都在寄存器之间算" _source="45"/>
+    </outline>
+    <outline text="⑪ 芯片工业" _source="46">
+      <outline text="制程就是栅长（关键尺寸）：栅长决定晶体管能做多小，是加工技术换代的那把尺子" _note="例：英文叫critical dimension，图中标为沟道长度L" _source="47"/>
+      <outline text="半导体技术演进时间线：从1947年的晶体管到2020年的5nm，一路向上不回头" _note="例：1958集成电路、1971 Intel 4004、2020 5nm CMOS" _source="48"/>
+      <outline text="芯片制造三段路：先画图纸做设计，再进厂制造，最后封装测试才能卖" _note="例：设计→制造→封装测试，课件配无尘车间漫画" _source="49">
+        <outline text="拆到最小：MOS管三端：源极进、漏极出、栅极当开关，中间靠绝缘层隔开硅衬底" _note="例：图中用显微照片标出栅极节距和沟道长度L" _source="50"/>
+      </outline>
+      <outline text="从硅锭到成品芯片：整根硅棒切片，过几十道工序，再切开、装壳、测试" _note="例：20到40道工序，晶圆测试后切割，坏die打叉" _source="51"/>
+      <outline text="四个层级看一个芯片：从外到内连放四次大：芯片、内核、逻辑电路、晶体管" _note="例：芯片级→内核级→逻辑电路级→晶体管级" _source="52"/>
+      <outline text="苹果M1：异构多核架构：一颗芯片里塞进CPU、GPU、DSP等各有所长的核" _note="例：图中含ARM Cortex-A8、C64x+ DSP、显示子系统" _source="53">
+        <outline text="一颗SoC撑起的手机功能：手机宣传的那些新玩法，背后都是一颗芯片在硬扛" _note="例：A16仿生、灵动岛、4800万像素、常亮显示" _source="54"/>
+      </outline>
+      <outline text="GPU的五个发展阶段：GPU从只会画图，一步步变成人工智能计算的主力" _note="例：1980 IBM 5150 到 2020 Ampere，每十年一阶段" _source="55">
+        <outline text="GPGPU的由来：有人发现显卡的并行算力可以拿来干通用计算" _note="例：2003年SIGGRAPH大会提出把GPU用于通用运算" _source="55"/>
+      </outline>
+      <outline text="国产CPU/DCU代表：国内做算力芯片的几家，各自挑了不同的技术路线" _note="例：海光7nm、华为64 TOPS INT8、壁仞1024 TFLOPS" _source="56">
+        <outline text="指令集与软件生态之争：硬件好造，难的是让现成程序平滑迁移过来" _note="例：海光ROCm、华为CANN、摩尔线程MUSA" _source="56"/>
+      </outline>
+    </outline>
+  </body>
+</opml>

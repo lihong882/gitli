@@ -1,0 +1,127 @@
+{
+  "format": "docx",
+  "verdict": "pass",
+  "checks": [
+    {
+      "id": "package",
+      "status": "pass"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u9644\u4e8c\uff1a\u81ea\u6d4b\u7ec3\u4e60"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u53c2\u8003\u7b54\u6848\u4e0e\u89e3\u6790"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "410C0000H"
+    }
+  ],
+  "summary": {
+    "paragraphs": 807,
+    "tables": [
+      {
+        "rows": 1,
+        "columns": 1
+      },
+      {
+        "rows": 5,
+        "columns": 5
+      },
+      {
+        "rows": 4,
+        "columns": 4
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 5,
+        "columns": 4
+      },
+      {
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "rows": 8,
+        "columns": 2
+      },
+      {
+        "rows": 3,
+        "columns": 6
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 8,
+        "columns": 3
+      },
+      {
+        "rows": 9,
+        "columns": 3
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "rows": 4,
+        "columns": 4
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 7,
+        "columns": 3
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 7,
+        "columns": 4
+      },
+      {
+        "rows": 3,
+        "columns": 3
+      }
+    ],
+    "sections": [
+      {
+        "page_twips": {
+          "w": "11906",
+          "h": "16838"
+        },
+        "margins_twips": {
+          "top": "1247",
+          "right": "1247",
+          "bottom": "1134",
+          "left": "1247",
+          "header": "720",
+          "footer": "720",
+          "gutter": "0"
+        }
+      }
+    ]
+  }
+}

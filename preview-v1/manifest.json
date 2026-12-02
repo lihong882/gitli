@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "backend": "native",
+  "rasterEngine": "libreoffice",
+  "source": "saved",
+  "inputPath": "C:\\Users\\li091\\Desktop\\计算机导论_期末重点_第2-4章.docx",
+  "sourceSha256": "a6a8d599ec6030cc9f60d395c20db128992f74297bd992b12bf43ddff539b1e4",
+  "dpi": 130,
+  "pageCount": 17,
+  "images": [
+    {
+      "index": 1,
+      "page": 1,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-v1\\page-0001.png",
+      "width": 1075,
+      "height": 1521,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 164740
+    },
+    {
+      "index": 2,
+      "page": 2,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-v1\\page-0002.png",
+      "width": 1075,
+      "height": 1521,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 175362
+    },
+    {
+      "index": 3,
+      "page": 3,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-v1\\page-0003.png",
+      "width": 1075,
+      "height": 1521,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 183487
+    },
+    {
+      "index": 4,
+      "page": 4,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-v1\\page-0004.png",
+      "width": 1075,
+      "height": 1521,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 218859
+    }
+  ],
+  "missingFonts": [
+    "Courier"
+  ]
+}

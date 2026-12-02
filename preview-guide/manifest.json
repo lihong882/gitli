@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "backend": "native",
+  "rasterEngine": "pdfium",
+  "source": "saved",
+  "inputPath": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\guide.pdf",
+  "sourceSha256": "84ce4c5dd48e8cd0156bc1dc455e463044b44f6a7f29937f239abd0a75527871",
+  "dpi": 120,
+  "pageCount": 17,
+  "images": [
+    {
+      "index": 1,
+      "page": 1,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-guide\\page-0001.png",
+      "width": 993,
+      "height": 1404,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 199040
+    },
+    {
+      "index": 2,
+      "page": 2,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-guide\\page-0002.png",
+      "width": 993,
+      "height": 1404,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 202399
+    },
+    {
+      "index": 3,
+      "page": 3,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-guide\\page-0003.png",
+      "width": 993,
+      "height": 1404,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 219983
+    },
+    {
+      "index": 4,
+      "page": 5,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-guide\\page-0004.png",
+      "width": 993,
+      "height": 1404,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 230163
+    },
+    {
+      "index": 5,
+      "page": 9,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-guide\\page-0005.png",
+      "width": 993,
+      "height": 1404,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 226444
+    },
+    {
+      "index": 6,
+      "page": 13,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-guide\\page-0006.png",
+      "width": 993,
+      "height": 1404,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 234785
+    },
+    {
+      "index": 7,
+      "page": 17,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-guide\\page-0007.png",
+      "width": 993,
+      "height": 1404,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 240223
+    }
+  ],
+  "missingFonts": []
+}

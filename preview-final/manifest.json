@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "backend": "native",
+  "rasterEngine": "pdfium",
+  "source": "saved",
+  "inputPath": "C:\\Users\\li091\\Desktop\\计算机导论_期末重点与练习_第2-4章.pdf",
+  "sourceSha256": "a3db3e2fe1eae51734ac777956f13f4d20cfe8c89d185991703cdbf027dde090",
+  "dpi": 110,
+  "pageCount": 22,
+  "images": [
+    {
+      "index": 1,
+      "page": 1,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-final\\page-0001.png",
+      "width": 910,
+      "height": 1287,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 182277
+    },
+    {
+      "index": 2,
+      "page": 22,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-final\\page-0002.png",
+      "width": 910,
+      "height": 1287,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 306785
+    }
+  ],
+  "missingFonts": []
+}

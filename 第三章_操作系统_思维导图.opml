@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>第三章 操作系统 · 思维导图</title>
+  </head>
+  <body>
+    <outline text="① 操作系统概述" _note="例：Unix、Windows、安卓、FreeRTOS 都是操作系统" _source="4">
+      <outline text="经典操作系统四例：服务器、个人电脑、手机、嵌入式各挑一个代表" _note="例：Unix、Windows(DOS)、安卓、FreeRTOS" _source="5">
+        <outline text="Unix 的诞生（1969）：贝尔实验室在 PDP-7 上做出，1973 年改用 C 重写才好移植" _note="例：BSD（伯克利）、System V（贝尔）、Solaris（Sun）" _source="6"/>
+        <outline text="POSIX 可移植接口：给各种 Unix 变种定一套统一接口，程序才能搬来搬去" _note="例：按 POSIX 写的程序，换一台机器也能编译运行" _source="6"/>
+      </outline>
+      <outline text="主流操作系统分类：两个角度看：血统（谁家的）和类型（怎么调度）" _note="例：安卓底层是 Linux，macOS 底层是 Unix" _source="7"/>
+    </outline>
+    <outline text="② 操作系统基本工作原理" _note="例：从手工插卡到分时轮转，机器利用率一路提高" _source="8">
+      <outline text="手工操作时代：程序写在卡片上、由读卡机读入，仍要人守着机器" _note="例：作业一个跑完才轮下一个，人机无法交互，效率低下" _source="9"/>
+      <outline text="跑一道程序先要加载：把磁盘上的程序搬进内存变成进程，CPU 才有指令可执行" _note="例：代码、静态数据、动态堆、栈都装进进程的地址空间" _source="10"/>
+      <outline text="内核在一道程序里的分工：程序从生到死，内核分头管进程、内存、中断和设备" _note="例：fork 生进程，mmap 分内存，printf 触发中断，最后清内存" _source="11"/>
+      <outline text="操作系统在软件栈的位置：应用在最外层，系统软件在中间，操作系统紧贴硬件" _note="例：上层调 API/GUI，OS 靠 HAL 管 CPU、内存、设备" _source="12"/>
+      <outline text="操作系统管四件事：任务（进程）、内存、文件、设备，各有一个管家负责" _note="例：任务管理器里每个进程，都归进程管理器排队" _source="13"/>
+      <outline text="操作系统的定义：它自己就是一道自动跑的程序，替人协调多个任务" _note="例：对外给出一串内核任务 API，靠它们管软硬件资源" _source="14"/>
+      <outline text="多道程序如何同时跑：两招：时间上轮着用 CPU，空间上各占一块内存" _note="例：轮转机制＋时空虚拟化，就是多道的全部秘密" _source="15">
+        <outline text="轮转机制：分时复用：内存里同时装多道程序，CPU 在它们之间来回复用" _note="例：下载大文件的同时还能打字，CPU 在两者间来回切" _source="16"/>
+        <outline text="时间片轮转（Round Robin）：每个进程只准跑一个时间片，用完被中断换下一个" _note="例：A 跑一格→中断→进程切换→B 跑一格，循环下去" _source="17"/>
+        <outline text="空间虚拟化：虚拟内存：每个程序都以为自己独占内存，其实地址被映射过" _note="例：磁盘文件先 copy 到 buffer，CPU 再从 buffer 读" _source="18"/>
+      </outline>
+      <outline text="加载操作系统（X86）：操作系统是电脑执行的第一道程序，得先被搬进内存" _note="例：BIOS 自检后从 MBR 读 512 bytes 引导程序到 0x7c00" _source="19">
+        <outline text="开机到关机的流程：加电自检→加载引导→初始化 CPU→执行指令→断电" _note="例：初始化要设 heap 地址、建中断向量表、配时钟频率" _source="20"/>
+      </outline>
+    </outline>
+    <outline text="③ 操作系统内核" _note="例：内核分四块：进程、内存、中断、文件" _source="21"/>
+    <outline text="④ 进程管理" _note="例：每打开一个程序，系统就多一条进程记录" _source="22">
+      <outline text="进程＝程序的一次执行：程序是躺在磁盘上的死代码，跑起来动起来才叫进程" _note="例：打开微信聊天→一个进程；同时放歌→两个进程并发" _source="22"/>
+      <outline text="进程控制块（PCB）：内核给每个进程建的档案，记着它是谁、处在什么状态" _note="例：fork() 建进程、_exit 退出，本质都是改 PCB" _source="23"/>
+      <outline text="进程的五种状态：初创、就绪、运行、等待、终止，按条件来回转换" _note="例：等键盘输入就进等待态，输入到了又回到就绪" _source="25">
+        <outline text="系统开销与上下文切换：换进程要存现场，切得越勤，管理花的力气越大" _note="例：切一次要存 PCB、地址空间、系统栈、打开文件表" _source="25"/>
+      </outline>
+      <outline text="PCB 队列：内核把 PCB 串成链表，按状态分成不同队伍排队" _note="例：就绪队列可多个、等待队列每事件一个、运行队列每 CPU 一个" _source="26"/>
+      <outline text="调度器与分派器：Scheduler 决定排谁，Dispatcher 把时间片真的交出去" _note="例：Scheduler 增删进程表，Dispatcher 分配到时间片" _source="27"/>
+      <outline text="FCFS 先来先服务：谁先进就绪队列谁先跑，短作业只能排后面干等" _note="例：27、3、5 ms 三个作业顺序跑，平均等待 19 ms" _source="28"/>
+      <outline text="SJF 短作业优先：每次都挑运行时间最短的作业，平均等待时间明显变小" _note="例：12、5、7、3 ms 四个作业，平均等待 6.5 ms" _source="29"/>
+      <outline text="时间片轮转调度：公平轮着来，切片越小切换越勤，光存上下文就费时间" _note="例：5 个进程轮着跑完，平均周转时间 668 ms" _source="30"/>
+      <outline text="进程与线程：同一个进程里可以有多条独立的执行流，那就是线程" _note="例：浏览器一个进程里，多条线程分别管渲染、网络和脚本" _source="31">
+        <outline text="任务管理器看线程数：Windows 任务管理器能列出每个进程开了几条线程" _note="例：Explorer.EXE 14 条线程，svchost.exe 74 条" _source="32"/>
+        <outline text="线程的定义与好处：进程是资源分配单位，线程是最小执行单位" _note="例：线程切换快、开销小，同一进程内共享数据好通信" _source="33"/>
+        <outline text="进程与线程分工对比：进程当资源提供者，线程当任务执行者，各管一头" _note="例：进程间通信麻烦，同一进程内的线程通信方便" _source="34"/>
+        <outline text="并发与并行：并发是一台机器轮流应付，并行是几台机器同时干" _note="例：2 队 1 台售货机＝并发；2 队 2 台＝并行" _source="35"/>
+      </outline>
+    </outline>
+    <outline text="⑤ 存储管理" _note="例：手机内存只有8GB，却能同时开很多App，靠的就是存储管理" _source="36">
+      <outline text="虚拟内存与地址映射：程序以为自己独占一大片内存，其实数据在内存和磁盘之间搬来搬去。" _note="例：读文件先把数据从磁盘copy到内存buffer，CPU再读buffer" _source="37"/>
+      <outline text="存储系统的层次结构：快的贵而小、慢的便宜而大，几层叠起来取长补短。" _note="例：寄存器→Cache→主存→磁盘，越往下越慢越大" _source="38"/>
+      <outline text="局部性原理：程序访问的地址爱扎堆，不是均匀撒满整个地址空间。" _note="例：循环体里的指令被反复执行，访问概率图上冒尖峰" _source="39">
+        <outline text="命中与未命中：要的数据在快的那层叫命中(Hit)，不在就得去慢层搬(Miss)。" _note="例：命中约50~100个CPU周期，未命中罚约10^6周期" _source="40"/>
+        <outline text="存储层次金字塔：塔尖最快最贵容量最小，塔底最慢最便宜容量最大。" _note="例：顶层Registers，中间Cache memory，底层Main memory" _source="41"/>
+      </outline>
+      <outline text="两种存储系统：一种是拼速度，一种是拼容量，都拿相邻两层存储组合。" _note="例：Cache与主存组成提速系统，主存与辅存组成扩容系统" _source="42">
+        <outline text="Cache与虚拟存储对比：Cache全用硬件、只差几倍；虚拟存储靠软件、差10^5倍。" _note="例：页(块)大小：Cache 1~16字，虚拟存储1KB~16KB" _source="43"/>
+      </outline>
+      <outline text="地址管理机制：程序里写的是假地址，跑起来要换成内存里的真地址。" _note="例：虚拟地址经页表(Page Table)换成物理地址" _source="44">
+        <outline text="虚拟地址转物理地址：地址拆成页号加页内偏移，页号查表换页框号，偏移照抄。" _note="例：课件提问64位机寻址空间多大，答案16TB" _source="45"/>
+        <outline text="地址总线决定内存上限：地址线越多，能编出的地址越多，能插的内存上限越大。" _note="例：8086 20位→1MB；80386DX 32位→4GB" _source="46"/>
+      </outline>
+      <outline text="段页管理三种表：分页像切等大的格子，分段按功能切块，段页式两样都用。" _note="例：页表、段表、段页表三套映射办法" _source="47">
+        <outline text="页表实现地址映射：页表就是一张对照表，记着每个虚页被放进内存哪个页框。" _note="例：用户程序0~3页各查表落到主存不同页框" _source="48"/>
+        <outline text="页式管理的优缺点：内存利用率高、变换快，但模块化和信息保护做得差。" _note="例：页表很长，需要占用很大的存储空间" _source="49"/>
+        <outline text="段式管理与段表：每段都从0开始编址，长度可长可短，段表记段长和起始地址。" _note="例：0段1K起始8K，1段500起始16K" _source="50"/>
+        <outline text="段页式地址映射：先查段表找到该段的页表在哪，再查页表找内存页框。" _note="例：每页4KB，0段12K正好拆成3页" _source="51"/>
+        <outline text="段式管理的优缺点：模块化好、便于共享和保护，但变换慢、内存利用率低。" _note="例：地址变换要做两次加法运算，时间长" _source="52"/>
+      </outline>
+      <outline text="页面替换算法：内存装不下时得挑一页扔出去，挑谁决定了程序跑得快不快。" _note="例：LRU换最久没用的，FIFO换最早进来的" _source="53">
+        <outline text="LRU与FIFO缺页对比：同一个访问序列，三种换页策略的缺页次数并不一样。" _note="例：4字一页、3个页框a,b,c，比LRU/OPT/FIFO" _source="54"/>
+      </outline>
+    </outline>
+    <outline text="⑥ 中断管理" _note="例：打印机喊没纸了，CPU先停下手上的程序去应急" _source="55">
+      <outline text="中断处理机制：中断本质是调一个内部函数，处理完再把被打断的程序接回去。" _note="例：保存上下文→修改栈指针→恢复上下文" _source="56">
+        <outline text="中断响应与处理过程：硬件先认出是谁打断的、按紧急程度排队，再存现场跳去处理。" _note="例：PSW、PC压进系统栈，处理完再恢复现场" _source="57"/>
+        <outline text="中断向量表：每类中断有固定入口，像电话簿按号查，放哪儿由硬件规定。" _note="例：0000时钟、0008 I/O、0016控制台中断" _source="58"/>
+        <outline text="异步中断与同步中断：异步是外界随机打断，同步是自己执行某条指令引出的。" _note="例：clock、IO、掉电属异步；SVC n、trap n属同步" _source="59"/>
+        <outline text="x86-64异常分类：CPU出错按编号分三档：可恢复的Fault、终止Abort、陷阱Trap。" _note="例：0号除零错、13号一般保护错、14号缺页" _source="60"/>
+        <outline text="强迫性与自愿性中断：一种你不想要也得处理，一种是你主动求系统帮忙。" _note="例：时钟、IO中断是被迫；open()系统调用是自愿" _source="61"/>
+      </outline>
+    </outline>
+    <outline text="⑦ 文件系统管理" _note="例：手机相册、微信聊天记录都是文件系统在管" _source="62">
+      <outline text="UNIX目录树：所有文件挂在一棵倒长的树上，连设备也当成文件用。" _note="例：/bin /etc /dev /home /usr 五个大目录" _source="63">
+        <outline text="UNIX文件物理结构：inode里存数据块地址，小文件直接指，大文件多级间接指。" _note="例：i_addr[0]~[9]直接，[10]~[12]一至三级间接" _source="64"/>
+        <outline text="顺序文件与记录号访问：记录一条挨一条排好，用读写指针按编号直接定位。" _note="例：Record…Record→EOF，指针指向某条记录" _source="65"/>
+      </outline>
+      <outline text="文本文件与二进制文件：文本文件存字符编码，二进制文件存要按格式解释的位。" _note="例：01000000~01000011按ASCII就是ABCD" _source="66">
+        <outline text="绝对路径与相对路径：绝对路径从盘符一路写到底，相对路径从当前目录算起。" _note="例：C:\Windows\System\QuickTime 是绝对路径" _source="67"/>
+      </outline>
+    </outline>
+    <outline text="⑧ 操作系统重点" _note="例：复习提纲：内核=进程/存储/中断/文件四大管理" _source="68">
+      <outline text="全章知识框架：全章分概述、工作原理、内核三块，内核再拆四大管理。" _note="例：内核部分含进程管理、存储管理、中断管理、文件管理" _source="69"/>
+    </outline>
+  </body>
+</opml>

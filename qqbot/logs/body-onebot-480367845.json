@@ -1,0 +1,58 @@
+{
+    "mode":  "snapshot",
+    "networks":  {
+                     "httpServers":  [
+                                         {
+                                             "name":  "http-default",
+                                             "accessToken":  "xoh2WTWrPnwVMUaAr_1Z3iNjTAwajjP2VTu3znMapfQ",
+                                             "messageFormat":  "array",
+                                             "reportSelfMessage":  false,
+                                             "host":  "127.0.0.1",
+                                             "port":  3000,
+                                             "path":  "/",
+                                             "enableWebSocket":  false
+                                         }
+                                     ],
+                     "httpClients":  [
+
+                                     ],
+                     "wsServers":  [
+                                       {
+                                           "name":  "ws-default",
+                                           "accessToken":  "WqqX0LQK066kAEM3uEYJQ2XfLgKS_l1xvAJiz8t6ZKI",
+                                           "messageFormat":  "array",
+                                           "reportSelfMessage":  false,
+                                           "host":  "127.0.0.1",
+                                           "port":  3001,
+                                           "path":  "/",
+                                           "role":  "Universal"
+                                       }
+                                   ],
+                     "wsClients":  [
+                                       {
+                                           "name":  "astrbot",
+                                           "enabled":  true,
+                                           "url":  "ws://127.0.0.1:6199/ws",
+                                           "role":  "Universal",
+                                           "accessToken":  "2a63576e919bdbe8ab011a3c080fb6ec",
+                                           "messageFormat":  "array",
+                                           "reportSelfMessage":  false,
+                                           "reconnectIntervalMs":  5000
+                                       }
+                                   ]
+                 },
+    "statusCommand":  {
+                          "enabled":  true,
+                          "swallow":  false,
+                          "cooldownSeconds":  5,
+                          "trigger":  "#sl"
+                      },
+    "historySync":  {
+                        "enabled":  false
+                    },
+    "notifications":  {
+                          "channelIds":  [
+
+                                         ]
+                      }
+}

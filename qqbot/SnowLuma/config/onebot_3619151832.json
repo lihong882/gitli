@@ -1,0 +1,53 @@
+{
+  "mode": "overlay",
+  "networks": {
+    "httpServers": [
+      {
+        "name": "http-default",
+        "accessToken": "2a63576e919bdbe8ab011a3c080fb6ec",
+        "messageFormat": "array",
+        "reportSelfMessage": false,
+        "host": "127.0.0.1",
+        "port": 3000,
+        "path": "/",
+        "enableWebSocket": false
+      }
+    ],
+    "httpClients": [],
+    "wsServers": [
+      {
+        "name": "ws-default",
+        "accessToken": "2a63576e919bdbe8ab011a3c080fb6ec",
+        "messageFormat": "array",
+        "reportSelfMessage": false,
+        "host": "127.0.0.1",
+        "port": 3001,
+        "path": "/",
+        "role": "Universal"
+      }
+    ],
+    "wsClients": [
+      {
+        "name": "astrbot",
+        "accessToken": "2a63576e919bdbe8ab011a3c080fb6ec",
+        "messageFormat": "array",
+        "reportSelfMessage": false,
+        "url": "ws://127.0.0.1:6199/ws",
+        "role": "Universal",
+        "reconnectIntervalMs": 5000
+      }
+    ]
+  },
+  "statusCommand": {
+    "enabled": true,
+    "swallow": false,
+    "cooldownSeconds": 5,
+    "trigger": "#sl"
+  },
+  "historySync": {
+    "enabled": false
+  },
+  "notifications": {
+    "channelIds": []
+  }
+}

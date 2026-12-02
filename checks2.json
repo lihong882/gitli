@@ -1,0 +1,137 @@
+{
+  "format": "docx",
+  "verdict": "pass",
+  "checks": [
+    {
+      "id": "package",
+      "status": "pass"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u8ba1\u7b97\u673a\u5bfc\u8bba"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "IEEE 754"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "Belady"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u4e2d\u65ad\u5904\u7406\u8fc7\u7a0b"
+    },
+    {
+      "id": "contains",
+      "status": "pass",
+      "text": "\u590d\u4e60\u5efa\u8bae"
+    }
+  ],
+  "summary": {
+    "paragraphs": 692,
+    "tables": [
+      {
+        "rows": 1,
+        "columns": 1
+      },
+      {
+        "rows": 5,
+        "columns": 5
+      },
+      {
+        "rows": 4,
+        "columns": 4
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 5,
+        "columns": 4
+      },
+      {
+        "rows": 5,
+        "columns": 6
+      },
+      {
+        "rows": 8,
+        "columns": 2
+      },
+      {
+        "rows": 3,
+        "columns": 6
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 8,
+        "columns": 3
+      },
+      {
+        "rows": 9,
+        "columns": 3
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 3,
+        "columns": 4
+      },
+      {
+        "rows": 4,
+        "columns": 4
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 7,
+        "columns": 3
+      },
+      {
+        "rows": 5,
+        "columns": 3
+      },
+      {
+        "rows": 7,
+        "columns": 4
+      },
+      {
+        "rows": 3,
+        "columns": 3
+      }
+    ],
+    "sections": [
+      {
+        "page_twips": {
+          "w": "11906",
+          "h": "16838"
+        },
+        "margins_twips": {
+          "top": "1247",
+          "right": "1247",
+          "bottom": "1134",
+          "left": "1247",
+          "header": "720",
+          "footer": "720",
+          "gutter": "0"
+        }
+      }
+    ]
+  }
+}

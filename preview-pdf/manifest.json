@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "backend": "native",
+  "rasterEngine": "pdfium",
+  "source": "saved",
+  "inputPath": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\scale_test.pdf",
+  "sourceSha256": "207d19fce85d06371c182eb3c567f3f4767255623a348045d370bacc5676bd51",
+  "dpi": 130,
+  "pageCount": 1,
+  "images": [
+    {
+      "index": 1,
+      "page": 1,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\preview-pdf\\page-0001.png",
+      "width": 1075,
+      "height": 1521,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 12611
+    }
+  ],
+  "missingFonts": []
+}

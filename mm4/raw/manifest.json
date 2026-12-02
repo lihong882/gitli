@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "backend": "native",
+  "rasterEngine": "pdfium",
+  "source": "saved",
+  "inputPath": "C:\\Users\\li091\\Desktop\\计导第四章.pdf",
+  "sourceSha256": "274e45f670b12b0f41709a369ede35906d85bed8f197321caa06decf704340d4",
+  "dpi": 110,
+  "pageCount": 56,
+  "images": [
+    {
+      "index": 1,
+      "page": 1,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\mm4\\raw\\page-0001.png",
+      "width": 910,
+      "height": 1287,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 176923
+    },
+    {
+      "index": 2,
+      "page": 2,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\mm4\\raw\\page-0002.png",
+      "width": 910,
+      "height": 1287,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 281600
+    },
+    {
+      "index": 3,
+      "page": 3,
+      "path": "C:\\Users\\li091\\Documents\\deepseek-harness\\default-workspace\\mm4\\raw\\page-0003.png",
+      "width": 910,
+      "height": 1287,
+      "rectangle": {
+        "x": 0,
+        "y": 0,
+        "width": 793.7333333333333,
+        "height": 1122.5333333333333
+      },
+      "byteLength": 180190
+    }
+  ],
+  "missingFonts": []
+}
